@@ -53,6 +53,17 @@ npm run dev
 
 Open the local address shown by Vite.
 
+## Static build & GitHub Pages
+
+The simulator and WASM solver run entirely in the browser, so the app can also
+be built as a static site (including on Windows without WSL) and published to
+GitHub Pages via `.github/workflows/deploy-pages.yml`:
+
+```bash
+npm run build:pages
+npm run preview:pages
+```
+
 ## Test
 
 Run the engine, solver, build, artifact, and rendered-page checks:
